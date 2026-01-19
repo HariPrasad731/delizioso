@@ -132,7 +132,7 @@ export default function Checkout() {
           <div className="relative rounded-2xl h-[320px] overflow-hidden">
             {/* MAP IMAGE */}
             <img
-              src="https://i.sstatic.net/HILmr.png"
+              src="https://media.wired.com/photos/59269cd37034dc5f91bec0f1/3:2/w_2560%2Cc_limit/GoogleMapTA.jpg"
               alt="Map"
               className="absolute inset-0 w-full h-full object-cover"
             />
