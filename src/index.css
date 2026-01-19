@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================= */
+/* GLOBAL SMOOTHNESS */
+/* ============================= */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ============================= */
+/* PERFECT CIRCLE STACKING */
+/* ============================= */
+.circle-wrapper {
+  @apply relative flex items-center justify-center;
+}
+
+.circle-outer {
+  @apply absolute rounded-full bg-[#F9F9F9];
+}
+
+.circle-middle {
+  @apply absolute rounded-full bg-white shadow-md;
+}
+
+.circle-image {
+  @apply relative rounded-full object-cover z-10;
+}
+
+/* ============================= */
+/* RESERVATION MODAL OVERLAY */
+/* ============================= */
+.reservation-overlay {
+  @apply fixed inset-0 bg-black/60 z-50 flex items-center justify-center;
+}
+
+.reservation-modal {
+  @apply bg-white rounded-2xl shadow-2xl max-w-[900px] w-full p-10 relative;
+}
+
+/* ============================= */
+/* FORM INPUTS (CONSISTENT UI) */
+/* ============================= */
+.input-field {
+  @apply bg-[#FAFAFA] rounded-xl px-5 py-4 outline-none w-full;
+}
+
+.select-field {
+  @apply bg-[#FAFAFA] rounded-xl px-5 py-4 outline-none w-full cursor-pointer;
+}
+
+/* ============================= */
+/* BUTTONS */
+/* ============================= */
+.btn-primary {
+  @apply bg-orange-500 text-white py-4 rounded-2xl font-medium hover:opacity-90 transition;
+}
+
+.btn-secondary {
+  @apply bg-green-500 text-white py-3 rounded-xl font-medium;
+}
